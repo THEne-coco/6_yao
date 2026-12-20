@@ -1,8 +1,8 @@
-{
+﻿{
   "versionCode": 100,
   "versionName": "1.0",
   "updateType": "apk",
-  "downloadUrl": "https://github.com/THEne-coco/6_yao/releases",
+  "downloadUrl": "https://github.com/THEne-coco/6_yao/raw/main/packages/liuyao-v1.0.apk",
   "notes": [
     "首个正式发布版本（v1.0）"
   ],
