@@ -1,10 +1,13 @@
 ﻿{
-  "versionCode": 100,
-  "versionName": "1.0",
+  "versionCode": 110,
+  "versionName": "1.1",
   "updateType": "apk",
-  "downloadUrl": "https://github.com/THEne-coco/6_yao/raw/main/packages/liuyao-v1.0.apk",
+  "downloadUrl": "https://github.com/THEne-coco/6_yao/raw/main/packages/6-yao-v1.1.apk",
   "notes": [
-    "首个正式发布版本（v1.0）"
+    "修复同版本误报更新问题并完善安卓安装权限",
+    "检查更新升级为遮罩加载弹窗，支持随时取消",
+    "新增多条国内加速更新与下载线路",
+    "优化每日一签跃出过渡动画与重置功能"
   ],
   "force": false
 }
